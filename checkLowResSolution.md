@@ -2,6 +2,9 @@ A modified version of the pre-existing plugin "[checkVideoResolution/1.0.0](http
 
 While they did all the hard work and know-how.. I just diddled around and modified it to suit my needs, as I collect lower resolution files to save HD space. Note: I am no expert at this, and you may wish to modify further encoding values, should you choose to also download my flow template along with this plugin.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/9NkZCR4/check-Low-Res-Solution-Plugin.png" alt="check-Low-Res-Solution-Plugin" border="0"></a>
+
+
 **## This plugin supports 240p,320p,360p,480p,720p,1080p,4KUHD,Other.**
 
 I use the "Other" node to further branch down and split 1080p and up files into different branches:
