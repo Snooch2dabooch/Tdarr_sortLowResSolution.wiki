@@ -1,1 +1,1 @@
-Welcome to the Tdarr-Plugin-Sort-Low-Res wiki!
+I'll admit im pretty new to all of this, but I spent a day or two messing around with making a Tdarr flow chart for my library, and modified a pre-existing resolution sorting file to focus on lower resolution files, as I do not collect 4k/8k files, and the current one was lacking 240p, 320p, 360p. Enjoy!
