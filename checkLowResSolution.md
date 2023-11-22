@@ -14,5 +14,5 @@ Over 100MB - for fast encode and CRF32
 
 
 **## My main goal is to check lower resolution videos, so you can:**
-* Converting 240p/320p/360p to 480p.
+* _AVOID_ Converting 240p/320p/360p to 480p.
 * Handle larger files over 1080p and attempt to scale down without 'too' much loss.
